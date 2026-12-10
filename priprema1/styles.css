@@ -1,0 +1,9 @@
+.congo {
+  background: #009739;
+  background: linear-gradient(
+    45deg,
+    rgba(0, 151, 57, 1) 0%,
+    rgba(255, 209, 0, 1) 50%,
+    rgba(220, 36, 31, 1) 100%
+  );
+}
